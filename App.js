@@ -2,9 +2,18 @@ import { StyleSheet, SafeAreaView, Platform } from 'react-native';
 import PokemonCard from './components/PokemonCard';
 
 export default function App() {
+  const charmanderData = {
+    name: 'Charmander',
+    image: require('./assets/charmander.png'),
+    type: "Fire",
+    hp: 39,
+    moves: ['Scratch', 'Ember', 'Flamethrower', 'Fire Spin'],
+    weaknesses: ['Water', 'Ground', 'Rock'],
+  };
+
   return (
     <SafeAreaView style={styles.container}>
-      <PokemonCard />
+      <PokemonCard {...charmanderData} />
     </SafeAreaView>
   );
 }
